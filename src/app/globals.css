@@ -121,11 +121,11 @@ html.dark .bg-black { background-color: #000000; }
 html.dark .bg-white\/90 { background-color: rgba(24, 24, 27, 0.9); }
 
 html.dark .border-gray-200,
-html.dark .divide-gray-200 > :not([hidden]) ~ :not([hidden]) {
+html.dark .divide-gray-200 > :not(:last-child) {
   border-color: #2a2a2e;
 }
 html.dark .border-gray-100,
-html.dark .divide-gray-100 > :not([hidden]) ~ :not([hidden]) {
+html.dark .divide-gray-100 > :not(:last-child) {
   border-color: #232326;
 }
 html.dark .hover\:border-gray-300:hover { border-color: #3a3a40; }
