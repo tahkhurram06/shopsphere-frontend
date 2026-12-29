@@ -2,6 +2,7 @@
 import { useState } from 'react';
 import { useRouter } from 'next/navigation';
 import { useAuth } from '@/context/AuthContext';
+import Logo from '@/components/common/Logo';
 
 export default function RegisterPage() {
   const [name, setName] = useState('');
@@ -46,9 +47,7 @@ export default function RegisterPage() {
 
       <div className="w-full max-w-sm animate-fade-in-up relative">
         <div className="flex flex-col items-center mb-8">
-          <div className="w-11 h-11 rounded-xl bg-gray-900 flex items-center justify-center mb-4 shadow-sm shadow-gray-900/10 transition-transform duration-300 hover:scale-105 hover:rotate-3">
-            <span className="text-white text-sm font-medium">S</span>
-          </div>
+          <Logo mark className="h-16 flex mb-4" />
           <h1 className="text-xl font-medium text-gray-900">Create an account</h1>
           <p className="text-sm text-gray-400 mt-1">Join ShopSphere</p>
         </div>

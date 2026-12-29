@@ -188,3 +188,7 @@ html.dark .shadow-xl.animate-fade-in-up {
 html.dark .bg-black\/40 {
   background-color: rgba(0, 0, 0, 0.6);
 }
+/* Brand logo: one image per theme */
+.logo-dark { display: none; }
+html.dark .logo-light { display: none; }
+html.dark .logo-dark { display: block; }

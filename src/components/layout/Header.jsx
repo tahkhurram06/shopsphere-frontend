@@ -7,6 +7,7 @@ import { useWishlist } from "@/context/WishlistContext";
 import Link from "next/link";
 import ThemeToggle from "@/components/layout/ThemeToggle";
 import SearchBar from "@/components/shop/SearchBar";
+import Logo from '@/components/common/Logo';
 
 export default function Header() {
   const { user, logout, loading } = useAuth();
@@ -54,12 +55,8 @@ export default function Header() {
           href="/"
           className="flex items-center gap-2.5 shrink-0 transition-opacity duration-150 hover:opacity-70"
         >
-          <div className="w-8 h-8 rounded-lg bg-gray-900 flex items-center justify-center shrink-0">
-            <span className="text-white text-sm font-medium">S</span>
-          </div>
-          <span className="font-medium text-gray-900 hidden sm:inline">
-            ShopSphere
-          </span>
+          <Logo mark className="h-9 flex sm:hidden" />
+          <Logo className="h-10 hidden sm:flex" />
         </Link>
 
         <div className="hidden sm:block flex-1 max-w-md">

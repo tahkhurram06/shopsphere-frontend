@@ -1,5 +1,6 @@
 import Link from 'next/link';
 import NewsletterForm from '@/components/common/NewsletterForm';
+import Logo from '@/components/common/Logo';
 
 const linkClass = 'text-sm text-gray-500 hover:text-gray-900 transition-colors duration-150';
 
@@ -9,10 +10,7 @@ export default function Footer() {
       <div className="max-w-6xl mx-auto px-4 sm:px-6 py-12 grid grid-cols-2 md:grid-cols-4 gap-10">
         <div className="col-span-2 md:col-span-1">
           <Link href="/" className="flex items-center gap-2.5 mb-3">
-            <div className="w-8 h-8 rounded-lg bg-gray-900 flex items-center justify-center">
-              <span className="text-white text-sm font-medium">S</span>
-            </div>
-            <span className="font-medium text-gray-900">ShopSphere</span>
+            <Logo className="h-10 flex" />
           </Link>
           {/* Edit this contact email */}
           <p className="text-sm text-gray-500 leading-relaxed">
